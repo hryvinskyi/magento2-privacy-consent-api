@@ -2,7 +2,7 @@
     "name": "hryvinskyi/magento2-privacy-consent-api",
     "description": "Contracts of the privacy consent suite: consents and their versions, the consent journal, forms, withdrawal actions.",
     "type": "magento2-module",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "license": "MIT",
     "authors": [
         {
@@ -13,6 +13,9 @@
     "require": {
         "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
         "magento/framework": "*"
+    },
+    "suggest": {
+        "hryvinskyi/magento2-privacy-consent": "The implementation of these contracts: versioned consents and their journal"
     },
     "autoload": {
         "files": [
